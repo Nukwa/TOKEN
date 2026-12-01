@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conditions Générales d'Utilisation – Dealing Pay</title>
+<style>
+  :root {
+    --primary: #1a3a6b;
+    --primary-light: #2b5ba8;
+    --accent: #f0a500;
+    --bg: #f7f9fc;
+    --text: #1f2933;
+    --muted: #5a6b7b;
+    --border: #dce3ec;
+    --warn-bg: #fff8e6;
+    --warn-border: #f0a500;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-size: 16px;
+  }
+  header.hero {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    color: #fff;
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+  header.hero h1 {
+    margin: 0 0 8px;
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+  }
+  header.hero p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 0.95rem;
+  }
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+  @media (max-width: 860px) {
+    .container { grid-template-columns: 1fr; gap: 16px; }
+    nav.toc { position: static !important; }
+  }
+  nav.toc {
+    position: sticky;
+    top: 24px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 0.9rem;
+  }
+  nav.toc h2 {
+    margin: 0 0 12px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--muted);
+  }
+  nav.toc ol {
+    margin: 0;
+    padding-left: 18px;
+  }
+  nav.toc li { margin-bottom: 6px; }
+  nav.toc a {
+    color: var(--primary);
+    text-decoration: none;
+  }
+  nav.toc a:hover { text-decoration: underline; }
+  main { min-width: 0; }
+  .notice {
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn-border);
+    padding: 16px 20px;
+    border-radius: 6px;
+    margin-bottom: 32px;
+    font-size: 0.93rem;
+  }
+  .notice strong { color: #8a5a00; }
+  section.article {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px 28px;
+    margin-bottom: 20px;
+  }
+  section.article h2 {
+    margin: 0 0 14px;
+    font-size: 1.2rem;
+    color: var(--primary);
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 8px;
+  }
+  section.article h3 {
+    margin: 20px 0 8px;
+    font-size: 1rem;
+    color: var(--primary-light);
+  }
+  section.article p { margin: 0 0 12px; }
+  section.article ul { margin: 0 0 12px; padding-left: 22px; }
+  section.article li { margin-bottom: 6px; }
+  .placeholder {
+    background: #fff3cd;
+    border-bottom: 1px dashed #d39e00;
+    padding: 0 4px;
+    font-weight: 600;
+    color: #7a5a00;
+    white-space: nowrap;
+  }
+  footer.page-footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 0.85rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+  }
+  footer.page-footer a { color: var(--primary); }
+  .back-top {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 0.85rem;
+    color: var(--primary);
+    text-decoration: none;
+  }
+  @media print {
+    header.hero { background: #fff; color: #000; }
+    nav.toc, .notice, footer.page-footer, .back-top { display: none; }
+    .container { grid-template-columns: 1fr; padding: 0; }
+    section.article { border: none; padding: 0 0 16px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>Conditions Générales d'Utilisation</h1>
+<h1>!!!ATENTION VERSION TEMPORAIRE!!!</h1>
+  <p>Dealing Pay — Dernière mise à jour : <span class="placeholder">01/12/2026</span></p>
+</header>
+
+<div class="container">
+
+  <nav class="toc" aria-label="Sommaire">
+    <h2>Sommaire</h2>
+    <ol>
+      <li><a href="#art1">Objet et acceptation</a></li>
+      <li><a href="#art2">Définitions</a></li>
+      <li><a href="#art3">Description du service</a></li>
+      <li><a href="#art4">Inscription et sécurité</a></li>
+      <li><a href="#art5">Obligations de l'utilisateur</a></li>
+      <li><a href="#art6">Tarifs et frais</a></li>
+      <li><a href="#art7">Exécution et responsabilité</a></li>
+      <li><a href="#art8">Données personnelles</a></li>
+      <li><a href="#art9">Activités prohibées</a></li>
+      <li><a href="#art10">Suspension et résiliation</a></li>
+      <li><a href="#art11">Modification des CGU</a></li>
+      <li><a href="#art12">Droit applicable</a></li>
+    </ol>
+  </nav>
+
+  <main>
+
+    <div class="notice">
+      <strong>⚠️ Document à compléter et à faire valider.</strong>
+      Ce modèle est un point de départ. Dealing Pay étant un service financier, ces CGU doivent être validées par un avocat spécialisé en droit bancaire et des nouvelles technologies avant publication. Les mentions légales (nom de la société, numéro d'agrément, adresse) doivent être complétées avec exactitude. Les champs surlignés en jaune sont à renseigner.
+    </div>
+
+    <section class="article" id="art1">
+      <h2>Article 1 – Objet et Acceptation</h2>
+      <p>Les présentes Conditions Générales d'Utilisation (« CGU ») régissent l'accès et l'utilisation de la plateforme <strong>Dealing Pay</strong> (le « Service »), accessible via l'application mobile et le site web édités par <span class="placeholder">[Nom de la société]</span>, société immatriculée au Cameroun sous le numéro <span class="placeholder">[Numéro NIU/RCCM]</span> et dont le siège social est situé à <span class="placeholder">[Adresse]</span> (ci-après « Dealing Pay », « nous » ou « notre »).</p>
+      <p>En créant un compte ou en utilisant le Service, l'utilisateur (« Vous » ou « l'Utilisateur ») accepte sans réserve les présentes CGU. Si vous n'acceptez pas ces conditions, vous ne devez pas utiliser le Service.</p>
+    </section>
+
+    <section class="article" id="art2">
+      <h2>Article 2 – Définitions</h2>
+      <ul>
+        <li><strong>Compte</strong> : Espace personnel de l'Utilisateur lui permettant d'accéder aux fonctionnalités du Service.</li>
+        <li><strong>Transaction</strong> : Toute opération de paiement, de transfert ou de retrait initiée via Dealing Pay.</li>
+        <li><strong>Frais</strong> : Somme prélevée par Dealing Pay pour l'utilisation du Service, telle que détaillée à l'Article 6.</li>
+        <li><strong>Partenaire Opérateur</strong> : Opérateur de mobile money (ex : MTN MoMo, Orange Money) ou tout autre prestataire technique tiers intervenant dans l'exécution des Transactions.</li>
+      </ul>
+    </section>
+
+    <section class="article" id="art3">
+      <h2>Article 3 – Description du Service</h2>
+      <p>Dealing Pay est un service technique de facilitation de paiements. Dealing Pay <strong>n'est ni une banque, ni un établissement de crédit, ni un établissement de monnaie électronique</strong>. Dealing Pay agit en tant qu'intermédiaire technique et/ou prestataire de services de paiement, selon le cadre réglementaire applicable.</p>
+      <p>Le Service permet notamment :</p>
+      <ul>
+        <li>L'initiation de paiements via les opérateurs de mobile money partenaires ;</li>
+        <li>Le suivi des Transactions en temps réel ;</li>
+        <li>La gestion d'un historique de transactions.</li>
+      </ul>
+    </section>
+
+    <section class="article" id="art4">
+      <h2>Article 4 – Inscription et Sécurité du Compte</h2>
+      <h3>4.1 Conditions d'inscription</h3>
+      <p>L'Utilisateur doit être une personne physique majeure ou une personne morale dûment représentée, disposant de la capacité juridique de contracter. L'Utilisateur s'engage à fournir des informations exactes, complètes et à jour.</p>
+      <h3>4.2 Sécurité</h3>
+      <p>L'Utilisateur est seul responsable de la confidentialité de ses identifiants (identifiant, mot de passe, code PIN). Dealing Pay ne saurait être tenue responsable d'un accès frauduleux résultant d'une négligence de l'Utilisateur.</p>
+      <p>L'Utilisateur s'engage à notifier immédiatement Dealing Pay en cas d'utilisation non autorisée de son Compte ou de perte de ses identifiants.</p>
+    </section>
+
+    <section class="article" id="art5">
+      <h2>Article 5 – Obligations de l'Utilisateur</h2>
+      <p>L'Utilisateur s'engage à :</p>
+      <ul>
+        <li>Ne pas utiliser le Service à des fins illégales, frauduleuses ou de blanchiment de capitaux ;</li>
+        <li>Ne pas tenter de contourner les mesures de sécurité ou de contrôle anti-fraude ;</li>
+        <li>Utiliser le Service conformément à sa destination et aux lois en vigueur au Cameroun et dans la zone CEMAC ;</li>
+        <li>Coopérer avec Dealing Pay dans le cadre de toute vérification d'identité (KYC) ou enquête réglementaire.</li>
+      </ul>
+    </section>
+
+    <section class="article" id="art6">
+      <h2>Article 6 – Tarifs et Frais</h2>
+      <p>Les Frais applicables sont consultables sur la page <span class="placeholder">[Lien vers la page Tarifs]</span> de l'application. Dealing Pay se réserve le droit de modifier ses tarifs à tout moment, avec un préavis de <strong>30 jours</strong> notifié par email ou via l'application.</p>
+      <p>Les Frais sont prélevés sur chaque Transaction réussie. Aucun Frais n'est appliqué sur les Transactions échouées ou annulées.</p>
+      <p><strong>Important :</strong> Les frais prélevés par les Partenaires Opérateurs (MTN, Orange, etc.) sont indépendants des Frais de Dealing Pay et ne sont pas remboursables par Dealing Pay.</p>
+    </section>
+
+    <section class="article" id="art7">
+      <h2>Article 7 – Exécution des Transactions et Responsabilité</h2>
+      <h3>7.1 Exécution</h3>
+      <p>Dealing Pay met en œuvre les moyens techniques nécessaires pour assurer l'exécution des Transactions. Toutefois, Dealing Pay est soumise à une <strong>obligation de moyens</strong> et non de résultat. L'exécution des Transactions dépend également de la disponibilité et de la performance des réseaux des Partenaires Opérateurs.</p>
+      <h3>7.2 Limitation de responsabilité</h3>
+      <p>Dealing Pay ne saurait être tenue responsable :</p>
+      <ul>
+        <li>Des interruptions de service dues à la maintenance, aux mises à jour ou à des cas de force majeure ;</li>
+        <li>Des défaillances des réseaux des Partenaires Opérateurs ;</li>
+        <li>Des dommages indirects (perte de chance, perte de chiffre d'affaires, atteinte à l'image) résultant de l'utilisation du Service.</li>
+      </ul>
+      <h3>7.3 Transactions non autorisées</h3>
+      <p>En cas de Transaction non autorisée signalée par l'Utilisateur, Dealing Pay procédera à une enquête dans les meilleurs délais. Si la Transaction non autorisée résulte d'une défaillance technique du Service, Dealing Pay remboursera le montant concerné. Si elle résulte d'une négligence de l'Utilisateur, la responsabilité de Dealing Pay ne pourra être engagée.</p>
+    </section>
+
+    <section class="article" id="art8">
+      <h2>Article 8 – Protection des Données Personnelles</h2>
+      <p>Dealing Pay collecte et traite les données personnelles de l'Utilisateur conformément à la <strong>Loi n° 2024/017 du 23 décembre 2024 relative à la protection des données à caractère personnel au Cameroun</strong> et aux réglementations applicables dans la zone CEMAC.</p>
+      <p><strong>Données collectées :</strong> identité, coordonnées, données financières (numéro de compte mobile money), données de transaction, données techniques (adresse IP, logs).</p>
+      <p><strong>Finalités :</strong> exécution du contrat, respect des obligations légales (LBC/FT, KYC), prévention de la fraude, amélioration du Service.</p>
+      <p><strong>Droits de l'Utilisateur :</strong> L'Utilisateur dispose d'un droit d'accès, de rectification, d'effacement et d'opposition sur ses données. Ces droits peuvent être exercés en contactant <span class="placeholder">[Email du DPO]</span>.</p>
+      <p>Les données sont conservées pendant la durée de la relation contractuelle et, après clôture du Compte, pendant la durée légale de conservation (généralement <strong>5 à 10 ans</strong> pour les obligations comptables et LBC/FT).</p>
+    </section>
+
+    <section class="article" id="art9">
+      <h2>Article 9 – Activités Prohibées</h2>
+      <p>Sont strictement interdites les utilisations du Service pour :</p>
+      <ul>
+        <li>Le blanchiment de capitaux et le financement du terrorisme ;</li>
+        <li>La fraude sous toutes ses formes ;</li>
+        <li>La vente de produits ou services illégaux au Cameroun ;</li>
+        <li>Les jeux d'argent non autorisés ;</li>
+        <li>Toute activité portant atteinte à l'ordre public ou aux bonnes mœurs.</li>
+      </ul>
+      <p>Dealing Pay se réserve le droit de suspendre ou de résilier tout Compte en cas de violation de ces interdictions, sans préavis et sans indemnité.</p>
+    </section>
+
+    <section class="article" id="art10">
+      <h2>Article 10 – Suspension et Résiliation</h2>
+      <h3>10.1 Suspension</h3>
+      <p>Dealing Pay peut suspendre l'accès au Compte en cas de :</p>
+      <ul>
+        <li>Suspicion de fraude ou d'activité illégale ;</li>
+        <li>Demande d'une autorité judiciaire ou réglementaire compétente ;</li>
+        <li>Non-respect des présentes CGU.</li>
+      </ul>
+      <h3>10.2 Résiliation</h3>
+      <p>L'Utilisateur peut résilier son Compte à tout moment, sans motif, via l'application ou par email. Dealing Pay peut résilier le Compte moyennant un préavis de <strong>30 jours</strong>, sauf en cas de manquement grave.</p>
+      <p>La résiliation entraîne la clôture du Compte. Les Transactions en cours seront traitées conformément aux présentes CGU.</p>
+    </section>
+
+    <section class="article" id="art11">
+      <h2>Article 11 – Modification des CGU</h2>
+      <p>Dealing Pay se réserve le droit de modifier les présentes CGU à tout moment. Toute modification substantielle fera l'objet d'une notification par email ou via l'application, avec un préavis de <strong>30 jours</strong>. À défaut de résiliation par l'Utilisateur dans ce délai, les nouvelles CGU s'appliqueront.</p>
+    </section>
+
+    <section class="article" id="art12">
+      <h2>Article 12 – Droit Applicable et Juridiction</h2>
+      <p>Les présentes CGU sont régies par le <strong>droit camerounais</strong> et, le cas échéant, par les règlements de la <strong>COBAC</strong> et de la <strong>CEMAC</strong> applicables aux services de paiement.</p>
+      <p>En cas de litige, les parties s'efforceront de trouver une solution amiable. À défaut, le litige sera soumis aux tribunaux compétents de <span class="placeholder">YAOUNDE</span>.</p>
+      <a class="back-top" href="#art1">↑ Revenir en haut</a>
+    </section>
+
+  </main>
+</div>
+
+<footer class="page-footer">
+  © <span class="placeholder">[Année]</span> Dealing Pay — Tous droits réservés. ·
+  <a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a>
+</footer>
+
+</body>
+</html>
